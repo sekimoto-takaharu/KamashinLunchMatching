@@ -1,0 +1,1 @@
+ /Users/user/KamashinLunchMatching/.dart_tool/flutter_build/ed3eb16b836c5a1f0c6548c562bc2de3/dart_build_result.json:  /Users/user/KamashinLunchMatching/.dart_tool/package_config.json /Users/user/KamashinLunchMatching/pubspec.yaml /opt/homebrew/share/flutter/bin/cache/dart-sdk/version

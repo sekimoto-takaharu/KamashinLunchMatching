@@ -1,0 +1,376 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A00000010000000000000001 /* KamakuraConnectApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000110000000000000001 /* KamakuraConnectApp.swift */; };
+		A00000010000000000000002 /* User.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000110000000000000002 /* User.swift */; };
+		A00000010000000000000003 /* Shop.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000110000000000000003 /* Shop.swift */; };
+		A00000010000000000000004 /* DailyQuest.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000110000000000000004 /* DailyQuest.swift */; };
+		A00000010000000000000005 /* MockData.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000110000000000000005 /* MockData.swift */; };
+		A00000010000000000000006 /* AppViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000110000000000000006 /* AppViewModel.swift */; };
+		A00000010000000000000007 /* SlackWebhookService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000110000000000000007 /* SlackWebhookService.swift */; };
+		A00000010000000000000008 /* VirtuePointService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000110000000000000008 /* VirtuePointService.swift */; };
+		A00000010000000000000009 /* RootTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000110000000000000009 /* RootTabView.swift */; };
+		A0000001000000000000000A /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0000011000000000000000A /* HomeView.swift */; };
+		A0000001000000000000000B /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0000011000000000000000B /* ProfileView.swift */; };
+		A0000001000000000000000C /* MapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0000011000000000000000C /* MapView.swift */; };
+		A0000001000000000000000D /* OrganizerSupportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0000011000000000000000D /* OrganizerSupportView.swift */; };
+		A0000001000000000000000E /* AppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0000011000000000000000E /* AppTheme.swift */; };
+		A0000001000000000000000F /* SectionHeader.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0000011000000000000000F /* SectionHeader.swift */; };
+		A00000010000000000000010 /* DailyQuestCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000110000000000000010 /* DailyQuestCard.swift */; };
+		A00000010000000000000011 /* ShopCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000110000000000000011 /* ShopCard.swift */; };
+		A00000010000000000000012 /* ReviewCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000110000000000000012 /* ReviewCard.swift */; };
+		A00000010000000000000013 /* RatingRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000110000000000000013 /* RatingRow.swift */; };
+		A00000010000000000000014 /* PrimaryButtonStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000110000000000000014 /* PrimaryButtonStyle.swift */; };
+		A00000010000000000000015 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A00000110000000000000015 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A00000100000000000000001 /* KamakuraConnect.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = KamakuraConnect.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A00000110000000000000001 /* KamakuraConnectApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KamakuraConnectApp.swift; sourceTree = "<group>"; };
+		A00000110000000000000002 /* User.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = User.swift; sourceTree = "<group>"; };
+		A00000110000000000000003 /* Shop.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shop.swift; sourceTree = "<group>"; };
+		A00000110000000000000004 /* DailyQuest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyQuest.swift; sourceTree = "<group>"; };
+		A00000110000000000000005 /* MockData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockData.swift; sourceTree = "<group>"; };
+		A00000110000000000000006 /* AppViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppViewModel.swift; sourceTree = "<group>"; };
+		A00000110000000000000007 /* SlackWebhookService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SlackWebhookService.swift; sourceTree = "<group>"; };
+		A00000110000000000000008 /* VirtuePointService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VirtuePointService.swift; sourceTree = "<group>"; };
+		A00000110000000000000009 /* RootTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootTabView.swift; sourceTree = "<group>"; };
+		A0000011000000000000000A /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		A0000011000000000000000B /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		A0000011000000000000000C /* MapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapView.swift; sourceTree = "<group>"; };
+		A0000011000000000000000D /* OrganizerSupportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrganizerSupportView.swift; sourceTree = "<group>"; };
+		A0000011000000000000000E /* AppTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTheme.swift; sourceTree = "<group>"; };
+		A0000011000000000000000F /* SectionHeader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SectionHeader.swift; sourceTree = "<group>"; };
+		A00000110000000000000010 /* DailyQuestCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyQuestCard.swift; sourceTree = "<group>"; };
+		A00000110000000000000011 /* ShopCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShopCard.swift; sourceTree = "<group>"; };
+		A00000110000000000000012 /* ReviewCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewCard.swift; sourceTree = "<group>"; };
+		A00000110000000000000013 /* RatingRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RatingRow.swift; sourceTree = "<group>"; };
+		A00000110000000000000014 /* PrimaryButtonStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrimaryButtonStyle.swift; sourceTree = "<group>"; };
+		A00000110000000000000015 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A00000110000000000000016 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A00000200000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A00000300000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				A00000300000000000000002 /* KamakuraConnect */,
+				A00000100000000000000001 /* KamakuraConnect.app */,
+			);
+			sourceTree = "<group>";
+		};
+		A00000300000000000000002 /* KamakuraConnect */ = {
+			isa = PBXGroup;
+			children = (
+				A00000110000000000000001 /* KamakuraConnectApp.swift */,
+				A00000300000000000000003 /* Models */,
+				A00000300000000000000004 /* ViewModels */,
+				A00000300000000000000005 /* Views */,
+				A00000300000000000000006 /* Services */,
+				A00000300000000000000007 /* Resources */,
+			);
+			path = KamakuraConnect;
+			sourceTree = "<group>";
+		};
+		A00000300000000000000003 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A00000110000000000000002 /* User.swift */,
+				A00000110000000000000003 /* Shop.swift */,
+				A00000110000000000000004 /* DailyQuest.swift */,
+				A00000110000000000000005 /* MockData.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		A00000300000000000000004 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				A00000110000000000000006 /* AppViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		A00000300000000000000005 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A00000110000000000000009 /* RootTabView.swift */,
+				A0000011000000000000000A /* HomeView.swift */,
+				A0000011000000000000000B /* ProfileView.swift */,
+				A0000011000000000000000C /* MapView.swift */,
+				A0000011000000000000000D /* OrganizerSupportView.swift */,
+				A00000300000000000000008 /* Components */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		A00000300000000000000006 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				A00000110000000000000007 /* SlackWebhookService.swift */,
+				A00000110000000000000008 /* VirtuePointService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		A00000300000000000000007 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				A00000110000000000000015 /* Assets.xcassets */,
+				A00000110000000000000016 /* Info.plist */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		A00000300000000000000008 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				A0000011000000000000000E /* AppTheme.swift */,
+				A0000011000000000000000F /* SectionHeader.swift */,
+				A00000110000000000000010 /* DailyQuestCard.swift */,
+				A00000110000000000000011 /* ShopCard.swift */,
+				A00000110000000000000012 /* ReviewCard.swift */,
+				A00000110000000000000013 /* RatingRow.swift */,
+				A00000110000000000000014 /* PrimaryButtonStyle.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A00000400000000000000001 /* KamakuraConnect */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A00000600000000000000001 /* Build configuration list for PBXNativeTarget "KamakuraConnect" */;
+			buildPhases = (
+				A00000500000000000000001 /* Sources */,
+				A00000200000000000000001 /* Frameworks */,
+				A00000500000000000000002 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = KamakuraConnect;
+			productName = KamakuraConnect;
+			productReference = A00000100000000000000001 /* KamakuraConnect.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A00000700000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					A00000400000000000000001 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = A00000600000000000000002 /* Build configuration list for PBXProject "KamakuraConnect" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A00000300000000000000001;
+			productRefGroup = A00000300000000000000001;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A00000400000000000000001 /* KamakuraConnect */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A00000500000000000000002 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A00000010000000000000015 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A00000500000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A00000010000000000000001 /* KamakuraConnectApp.swift in Sources */,
+				A00000010000000000000002 /* User.swift in Sources */,
+				A00000010000000000000003 /* Shop.swift in Sources */,
+				A00000010000000000000004 /* DailyQuest.swift in Sources */,
+				A00000010000000000000005 /* MockData.swift in Sources */,
+				A00000010000000000000006 /* AppViewModel.swift in Sources */,
+				A00000010000000000000007 /* SlackWebhookService.swift in Sources */,
+				A00000010000000000000008 /* VirtuePointService.swift in Sources */,
+				A00000010000000000000009 /* RootTabView.swift in Sources */,
+				A0000001000000000000000A /* HomeView.swift in Sources */,
+				A0000001000000000000000B /* ProfileView.swift in Sources */,
+				A0000001000000000000000C /* MapView.swift in Sources */,
+				A0000001000000000000000D /* OrganizerSupportView.swift in Sources */,
+				A0000001000000000000000E /* AppTheme.swift in Sources */,
+				A0000001000000000000000F /* SectionHeader.swift in Sources */,
+				A00000010000000000000010 /* DailyQuestCard.swift in Sources */,
+				A00000010000000000000011 /* ShopCard.swift in Sources */,
+				A00000010000000000000012 /* ReviewCard.swift in Sources */,
+				A00000010000000000000013 /* RatingRow.swift in Sources */,
+				A00000010000000000000014 /* PrimaryButtonStyle.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A00000800000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"KamakuraConnect/Resources\"";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = KamakuraConnect/Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.KamakuraConnect;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphonesimulator iphoneos";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A00000800000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"KamakuraConnect/Resources\"";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = KamakuraConnect/Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.KamakuraConnect;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphonesimulator iphoneos";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		A00000800000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		A00000800000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A00000600000000000000001 /* Build configuration list for PBXNativeTarget "KamakuraConnect" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A00000800000000000000001 /* Debug */,
+				A00000800000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A00000600000000000000002 /* Build configuration list for PBXProject "KamakuraConnect" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A00000800000000000000003 /* Debug */,
+				A00000800000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A00000700000000000000001 /* Project object */;
+}
